@@ -1,0 +1,30 @@
+body {
+    background-color:blue;
+}
+
+h1 {
+    text-align: justify;
+    color:black;
+    font-family:consolas;
+    font-size:300%;
+}
+
+h2 {
+    text-align: center;
+    color:black;
+    font-family:consolas;
+    font-size:200%;
+}
+
+p  {
+    color:black;
+    font-family: arial;
+    text-align: justify;
+    font-size: 100%;
+}
+a {
+    color: blue;
+    font-family: Comic Sans MS;
+    text-align: center;
+    font-size: 100%;
+}
